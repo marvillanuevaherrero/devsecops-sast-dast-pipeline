@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "devsecops-security-pipeline"
+version = "1.0.0"
+description = "Reproducible SAST and DAST security gates for a local web application"
+requires-python = ">=3.11"
+dependencies = ["Flask>=3.0,<4", "gunicorn>=22,<24"]
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.8,<1"]
+[tool.setuptools.packages.find]
+include = ["demo_app*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

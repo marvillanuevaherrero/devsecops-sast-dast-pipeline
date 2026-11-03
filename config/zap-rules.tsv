@@ -1,0 +1,3 @@
+# OWASP ZAP baseline rule overrides.
+# Format: rule_id<TAB>action<TAB>description
+# Add reviewed exceptions only. Never blanket-ignore alerts.
