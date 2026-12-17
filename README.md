@@ -1,10 +1,9 @@
 # DevSecOps SAST + DAST Security Pipeline
 
-[![Security pipeline](https://github.com/OWNER/REPOSITORY/actions/workflows/security.yml/badge.svg)](https://github.com/OWNER/REPOSITORY/actions/workflows/security.yml)
+[![Security pipeline](https://github.com/marvillanuevaherrero/devsecops-sast-dast-pipeline/actions/workflows/security.yml/badge.svg)](https://github.com/marvillanuevaherrero/devsecops-sast-dast-pipeline/actions/workflows/security.yml)
 
 Reproducible GitHub Actions security pipeline that analyzes Python application source with **Semgrep** and tests a running local web service with **OWASP ZAP Baseline**. Built to demonstrate defensive CI security gates, actionable reporting, and separation of static and dynamic security testing.
 
-> Replace `OWNER/REPOSITORY` in the badge URL after creating your GitHub repository.
 
 ## Features
 
